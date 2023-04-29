@@ -1,2 +1,3 @@
-Welcome to the Zeon wiki!
-[[Gjk]]
+**Добро пожаловать в Hexolitica!**
+
+Hexolitica — геополитический текстовый симулятор.
